@@ -1,0 +1,1 @@
+PeerJS MIT, qrcode-generator MIT
